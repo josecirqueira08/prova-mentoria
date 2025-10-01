@@ -1,0 +1,14 @@
+import java.util.Scanner;
+public class Entradadedado{
+    public Static vaid main(String[]orgs){
+    Scanner dteclado=new scanner(system.in);
+    double celsius,kelvin e fahrenheit;
+    system.out.println("digite o celsius:");
+    celsius=dteclado.nextdouble();
+    fohrenheit=(celsius*9/5)+32;
+    kelvin=celsius+273.15;
+   system.out.println("temperatura em celsius: " + celsius);
+   system.out.println("temperatura em fahrenheit: " + fahrenheit);
+   system.out.println("temperatura em kelvin: " + kelvin);
+  }
+ }

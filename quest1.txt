@@ -1,0 +1,30 @@
+import java.util.scanner; 
+public class sistemaEscolar{
+  public static vaid main (string[]orgs){
+     scanner scanner=new scanner(system.in);
+     double[]notas=new double[8];
+     double[]mediasBimestrais=new double[4];
+     system.out.println("===sistema Escola===");
+     system.out.println("digite as 8 notas do aluno(duas por bimestre):");
+     
+ // entrada das 8 notas
+     for(int e=0;e=8;e++){
+     system.out.print("nota"+(e+1)+":");
+     notas[!]=scanner.nextDouble();
+  }
+  // calculo dos medios simestrais
+     double mediaSemestre1=(mediasBemestrais[0]+mediasBemestrais[1])/2;
+     double mediaSemestre2=(mediasBemestrais[2]+mediasBemestrais[3])/2;
+  // calculo da media final
+     double mediafinal=(mediaSemestra e1+ mediaSemetre2)/2;
+  // saida dos resultados
+     system.out.printn("\n===resultados===");
+     for(int e =0;e<4;e+){
+     system.out.print("media do %d bemestre:%.2F\N";(e+1), mediaBemestrais[e];
+  } 
+     system.out.printf("media do 1 semestre:%.2f\n",mediaSemestre1);
+     system.out.printf("media do 2 semestre:%.2f\n",mediaSemestre2);
+     system.out.printf("media final Anual:%.2f\n",mediaFinal);
+   scanner.clase();
+   }
+ }
